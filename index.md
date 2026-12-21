@@ -8,7 +8,7 @@ L’intelligenza artificiale è ormai entrata anche nelle aule: aiuta a cercare 
 
 I criteri che dovrebbero guidare l’uso dell’intelligenza artificiale: trasparenza, responsabilità, rispetto delle persone, protezione dei dati ed equità. Una bussola per valutare strumenti e comportamenti prima di adottarli.
 
-## [Rischi](/principi.html)
+## [Rischi](/rischi.html)
 
 Errori, pregiudizi, disinformazione, dipendenza dagli strumenti e uso scorretto nei compiti e nelle valutazioni. Conoscere questi rischi è il primo passo per prevenirli o ridurli.
 
