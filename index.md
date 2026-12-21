@@ -4,7 +4,7 @@
 
 L’intelligenza artificiale è ormai entrata anche nelle aule: aiuta a cercare informazioni, scrivere, tradurre, programmare e studiare, ma pone domande su responsabilità, equità, privacy e autonomia. Questo sito raccoglie materiali e riflessioni per affrontare tali domande con criteri chiari, distinguendo le opportunità dai rischi e trasformando i principi in scelte concrete per la vita scolastica.
 
-## [Principi](LINK_PRINCIPI)
+## [Principi](/principi.html)
 
 I criteri che dovrebbero guidare l’uso dell’intelligenza artificiale: trasparenza, responsabilità, rispetto delle persone, protezione dei dati ed equità. Una bussola per valutare strumenti e comportamenti prima di adottarli.
 
