@@ -6,7 +6,7 @@ permalink: /principi.html
 
 Usare l’intelligenza artificiale a scuola non significa soltanto ottenere risposte più rapidamente. Significa anche decidere come usarla senza rinunciare al proprio giudizio, rispettando le altre persone e proteggendo chi potrebbe trovarsi in una posizione più debole. Questi cinque principi possono aiutare docenti e studenti della scuola secondaria a orientarsi nelle scelte quotidiane.
 
-Trasparenza
+## Trasparenza
 
 Chi usa l’IA dovrebbe poter dichiarare apertamente di averla usata, per quale scopo e in quale fase del lavoro. La trasparenza non riduce il valore di un elaborato: permette invece di distinguere il contributo dello strumento da quello della persona e di valutare correttamente il percorso svolto.
 
