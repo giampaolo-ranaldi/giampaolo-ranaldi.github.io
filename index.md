@@ -12,6 +12,6 @@ I criteri che dovrebbero guidare l’uso dell’intelligenza artificiale: traspa
 
 Errori, pregiudizi, disinformazione, dipendenza dagli strumenti e uso scorretto nei compiti e nelle valutazioni. Conoscere questi rischi è il primo passo per prevenirli o ridurli.
 
-## [A scuola](LINK_A_SCUOLA)
+## [A scuola](/scuola.html)
 
 Indicazioni e spunti per portare il tema in classe: regole condivise, attività didattiche, valutazione degli apprendimenti e responsabilità di docenti e studenti nell’uso quotidiano dell’AI.
