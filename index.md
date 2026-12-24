@@ -15,3 +15,5 @@ Errori, pregiudizi, disinformazione, dipendenza dagli strumenti e uso scorretto 
 ## [A scuola](/scuola.html)
 
 Indicazioni e spunti per portare il tema in classe: regole condivise, attività didattiche, valutazione degli apprendimenti e responsabilità di docenti e studenti nell’uso quotidiano dell’AI.
+
+*A cura di Giampaolo Ranaldi*
