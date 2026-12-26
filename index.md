@@ -1,19 +1,22 @@
-# Etica dell’intelligenza artificiale a scuola
+---
+title: "Etica dell’IA a scuola"
+permalink: /
+---
 
-*Principi, rischi e scelte pratiche per chi insegna e per chi impara.*
+Materiali per docenti e studenti della scuola secondaria. Il sito propone esempi e attività per decidere quando usare l’IA, come verificare le sue risposte e quali scelte lasciare alle persone.
 
-L’intelligenza artificiale è ormai entrata anche nelle aule: aiuta a cercare informazioni, scrivere, tradurre, programmare e studiare, ma pone domande su responsabilità, equità, privacy e autonomia. Questo sito raccoglie materiali e riflessioni per affrontare tali domande con criteri chiari, distinguendo le opportunità dai rischi e trasformando i principi in scelte concrete per la vita scolastica.
+## Da provare in classe
 
-## [Principi](/principi.html)
+### Verificare un riassunto dell’IA — 30 minuti
 
-I criteri che dovrebbero guidare l’uso dell’intelligenza artificiale: trasparenza, responsabilità, rispetto delle persone, protezione dei dati ed equità. Una bussola per valutare strumenti e comportamenti prima di adottarli.
+La classe confronta un riassunto generato dall’IA con una fonte fornita. Gli studenti individuano che cosa il riassunto riporta correttamente, che cosa omette e che cosa va corretto.
 
-## [Rischi](/rischi.html)
+[Vai all’attività sul riassunto](/scuola.html)
 
-Errori, pregiudizi, disinformazione, dipendenza dagli strumenti e uso scorretto nei compiti e nelle valutazioni. Conoscere questi rischi è il primo passo per prevenirli o ridurli.
+## Esplora il sito
 
-## [A scuola](/scuola.html)
-
-Indicazioni e spunti per portare il tema in classe: regole condivise, attività didattiche, valutazione degli apprendimenti e responsabilità di docenti e studenti nell’uso quotidiano dell’AI.
+- [Principi: cinque criteri per orientarsi](/principi.html) — Trasparenza, responsabilità, rispetto delle persone, protezione dei dati ed equità. Ogni principio è accompagnato da un esempio e da una domanda.
+- [Rischi: che cosa può andare storto](/rischi.html) — Per riconoscere i problemi prima di usare o condividere una risposta dell’IA.
+- [A scuola: attività da svolgere in classe](/scuola.html) — Per mettere in pratica i principi a partire da un caso concreto.
 
 *A cura di Giampaolo Ranaldi*
